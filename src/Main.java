@@ -1,13 +1,69 @@
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 void main() {
-    //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-    // to see how IntelliJ IDEA suggests fixing it.
-    IO.println(String.format("Hello and welcome!"));
+    System.out.println("Задание №1");
 
-    for (int i = 1; i <= 5; i++) {
-        //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-        // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-        IO.println("i = " + i);
+    for (int i = 1; i <= 10; i++) {
+        System.out.println(i);
     }
+
+    System.out.println("Задание №2");
+
+    for (int i = 10; i > 0; i--) {
+        System.out.println(i);
+    }
+
+    System.out.println("Задание №3"); //Так как 0 делится на 2 без остатка, посчитаем его так же четным.
+
+    for (int i = 0; i < 17; i += 2) {
+        System.out.println(i);
+    }
+
+    System.out.println("Задание №4");
+
+    for (int i = 10; i >= -10; i--) {
+        System.out.println(i);
+    }
+
+    System.out.println("Задание №5");
+
+    for (int i = 1904; i <= 2096; i += 4) {
+        System.out.println(i + " год является високосным");
+    }
+
+    System.out.println("Задание №6");
+
+    for (int i = 7; i <= 98; i += 7) {
+        System.out.println(i);
+    }
+    System.out.println("Задание №7");
+
+    for (int i = 1; i <= 512; i *= 2) {
+        System.out.println(i);
+    }
+
+    System.out.println("Задание №8");
+    int salary = 29000;
+    int total = 0;
+    for (int i = 0; i < 12; i++) {
+        total += salary;
+        System.out.println("Месяц " + (i + 1) + ", сумма накоплений равна " + total + " рублей.");
+    }
+
+    System.out.println("Задание №9");
+    total = 0;
+    for (int i = 0; i < 12; i++) {
+        total = total + (total / 100);
+        total += salary;
+        System.out.println("Месяц " + (i + 1) + ", сумма накоплений равна " + total + " рублей.");
+    }
+
+    System.out.println("Задание №10");
+    int a = 2;
+    int b = 0;
+    for (int i = 1; i <= 10; i++) {
+        b = a * i;
+        System.out.println(a + " * " + i + " = " + b);
+    }
+
 }
